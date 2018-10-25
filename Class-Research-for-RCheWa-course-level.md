@@ -1,0 +1,1 @@
+The purpose of the project to support QA in Ed of RcheWa level that require the research during the course. 
